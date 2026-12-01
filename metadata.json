@@ -1,0 +1,6 @@
+{
+  "name": "JK Premium Ice Cream — Digital Menu | Since 1990",
+  "description": "Official digital menu for JK Premium Ice Cream in Manavadar, Gujarat (Since 1990). Sweet Moments, Premium Taste.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
